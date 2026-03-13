@@ -1,0 +1,66 @@
+{
+  "name": "@typescriptprime/safe-init-cwd",
+  "type": "module",
+  "version": "0.0.0",
+  "description": "A tiny utility to return a safe INIT_CWD by validating process.env.INIT_CWD against process.cwd()",
+  "keywords": [
+    "process.cwd",
+    "utility",
+    "init-cwd",
+    "working-directory",
+    "initial-working-directory"
+  ],
+  "scripts": {
+    "build": "tsc -p sources/tsconfig.json",
+    "lint": "eslint",
+    "test": "ava"
+  },
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/types/index.d.ts"
+    }
+  },
+  "files": [
+    "dist/**/*",
+    "LICENSE",
+    "README.md"
+  ],
+  "license": "Apache-2.0",
+  "ava": {
+    "files": [
+      "tests/**/*.test.ts"
+    ],
+    "nodeArguments": [
+      "--import=tsx"
+    ],
+    "workerThreads": false,
+    "typescript": {
+      "rewritePaths": {
+        "@/": "./sources/"
+      },
+      "compile": false
+    }
+  },
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/types/index.d.ts",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TypescriptPrime/safe-init-cwd.git"
+  },
+  "devDependencies": {
+    "@ava/typescript": "^6.0.0",
+    "@types/node": "^24.11.0",
+    "@typescript-eslint/eslint-plugin": "^8.56.1",
+    "@typescript-eslint/parser": "^8.56.1",
+    "ava": "^7.0.0",
+    "eslint": "^10.0.2",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3",
+    "typescript-eslint": "^8.56.1"
+  },
+  "dependencies": {
+    "es-toolkit": "^1.45.0"
+  }
+}
