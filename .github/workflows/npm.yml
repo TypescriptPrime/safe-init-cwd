@@ -26,7 +26,7 @@ jobs:
       - name: Install dependencies
         run: npm i
       - name: Bump package.json version from tag
-        uses: TypescriptPrime/bump-packagejson-version@54f070f17064015698684ae9dfd4d72d98ffe59e
+        uses: TypescriptPrime/bump-packagejson-version@72720c4d073ed0c5b9e9393d7334abfe3fabb47c
       - name: Build
         run: npm run build
       - name : Publish to npm
@@ -51,7 +51,7 @@ jobs:
       - name: Install dependencies
         run: npm i
       - name: Bump package.json version from tag
-        uses: TypescriptPrime/bump-packagejson-version@54f070f17064015698684ae9dfd4d72d98ffe59e
+        uses: TypescriptPrime/bump-packagejson-version@72720c4d073ed0c5b9e9393d7334abfe3fabb47c
       - name: Build
         run: npm run build
       - name : Publish to npm
@@ -76,7 +76,7 @@ jobs:
       - name: Install dependencies
         run: npm i
       - name: Bump package.json version from tag
-        uses: TypescriptPrime/bump-packagejson-version@54f070f17064015698684ae9dfd4d72d98ffe59e
+        uses: TypescriptPrime/bump-packagejson-version@72720c4d073ed0c5b9e9393d7334abfe3fabb47c
       - name: Build
         run: npm run build
       - name : Publish to npm
